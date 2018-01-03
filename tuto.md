@@ -199,9 +199,9 @@ gpg: NOTE: you should run 'diskperf -y' to enable the disk statistics
 gpg: NOTE: you should run 'diskperf -y' to enable the disk statistics
 gpg: NOTE: you should run 'diskperf -y' to enable the disk statistics
 MQM could not display the text for error 536895891.
-              </pre>
+```
 Now go for a coffee. It will take a long time until you see:
-<pre>
+```
 gpg: key 1D83E1B0 marked as ultimately trusted
 public and secret key created and signed.
 

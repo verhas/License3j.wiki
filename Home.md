@@ -55,7 +55,7 @@ similar using Java command line.
 The License3j module can be downloaded from the Sonatype central repository. To search the central repo
 follow the URL http://central.sonatype.org/
 
- If you use maven you can insert the lines
+If you use maven you can insert the lines
 
 ```
 		<dependency>
@@ -66,6 +66,9 @@ follow the URL http://central.sonatype.org/
 ```
 
 into your `pom.xml` file.
+
+If you just want to use the command line version then create a directory named `lib` under the installation directory
+where you copied the `license3j.bat` file and save the downloaded JAR file there.
 
 ## Notes to the installation
 

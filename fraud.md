@@ -18,7 +18,7 @@ hard to replace it and when the key ring is loaded it will ensure that the
 ring itself was not tampered.
 
 ```
-          lic.loadKeyRingFromResource("pubring.gpg", digest);
+   4.       lic.loadKeyRingFromResource("pubring.gpg", digest);
 ```          
 
  License3j also provides easy way to get this byte array in Java

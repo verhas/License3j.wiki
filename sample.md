@@ -91,7 +91,7 @@ If you are debugging, not serious or for some other reason do not want this
 extra security check to be performed then you can pass `null` as second
 argument to method `loadKeyRingFromResource()`. For more information why
 you need to include your digest into the code and pass it to the key ring
-loading have a look at the page {{./fraud.html}}.
+loading have a look at the [page](fraud.md).
 
 If you look at the API you can see that there are other versions of this
 method, namely the overloaded `loadKeyRing()` with different parameters

@@ -226,9 +226,13 @@ The name of the files are `secring.pgp` and
 `pubring.pgp`.
 
 START UPDATE
+
 Per https://github.com/verhas/License3j/issues/24 then run,
+
 gpg --export > pubring.gpg
+
 gpg --export-secret-keys > secring.gpg
+
 END UPDATE
 
 Now that you have a public and a private key in two key ring

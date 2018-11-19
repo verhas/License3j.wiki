@@ -225,6 +225,12 @@ C:\Documents and Settings\verhas\Application Data\gnupg
 The name of the files are `secring.pgp` and
 `pubring.pgp`.
 
+START UPDATE
+Per https://github.com/verhas/License3j/issues/24 then run,
+gpg --export > pubring.gpg
+gpg --export-secret-keys > secring.gpg
+END UPDATE
+
 Now that you have a public and a private key in two key ring
 files we go ahead and create encoded license file. To do that
 open your favorite text editor (mine one is vi) and create a

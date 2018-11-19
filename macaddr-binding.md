@@ -2,7 +2,7 @@
 
 You may want to restrict the use of your software to a certain machine. To do
 this license3j provides a class `HardwareBinder` that makes it possible to
-get a hardware ID. You can encode this ID into the license as a <feature> and
+get a hardware ID. You can encode this ID into the license as a `<feature>` and
 when the license is checked you can calculate it again and compare the value to
 the one that is in the license.
 

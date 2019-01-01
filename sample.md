@@ -1,3 +1,4 @@
+# OUTDATED valid only for version prior 3.0.0
 # Sample use of license3j
 
 This document describes via a simple example how to use license3j in your

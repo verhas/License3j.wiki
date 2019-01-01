@@ -1,3 +1,4 @@
+# OUTDATED valid only for version prior 3.0.0
 # Manage Licenses using License3j and GPG
 
 ## Introduction

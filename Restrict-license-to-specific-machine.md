@@ -1,5 +1,6 @@
-# Binding a license to network card
 ### As of version 3.2.0
+
+***
 
 You may want to restrict the use of your software to a certain machine. To do
 this license3j provides a class `HardwareBinder` that makes it possible to
